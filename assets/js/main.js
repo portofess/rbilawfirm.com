@@ -60,7 +60,7 @@ document.addEventListener('DOMContentLoaded', () => {
     revealNodes.forEach((el) => el.classList.add('is-visible'));
   }
 
-  // 4. Hairline Accordion Controller (FAQ & Practice Details)
+  // 4. Hairline Accordion Controller (FAQ)
   document.querySelectorAll('[data-accordion-trigger]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const isExpanded = btn.getAttribute('aria-expanded') === 'true';
@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', () => {
         btn.setAttribute('aria-expanded', 'true');
         btn.nextElementSibling?.classList.remove('hidden');
         const icon = btn.querySelector('[data-accordion-icon]');
-        if (icon) icon.style.transform = 'rotate(-90deg)';
+        if (icon) icon.style.transform = 'rotate(180deg)';
       }
     });
   });
@@ -89,33 +89,34 @@ document.addEventListener('DOMContentLoaded', () => {
     homeArticlesGrid.innerHTML = preview
       .map(
         (item) => `
-        <article class="group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] hover:-translate-y-1 hover:shadow-[var(--shadow-float)] transition-all duration-300 flex flex-col justify-between">
+        <article class="surface-white-card group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] hover:-translate-y-1 hover:shadow-[var(--shadow-float)] transition-all duration-300 flex flex-col justify-between">
           <div>
-            <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[var(--bg-warm)]">
+            <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[#F5F9FF]">
               <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
             </a>
             <div class="p-6 sm:p-7">
-              <div class="flex items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--surface-authority)] mb-3">
+              <div class="flex items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] card-ink-accent text-[#0F4799] mb-3">
                 <span>${item.category}</span>
-                <span class="text-[var(--ink-muted)] font-normal normal-case tracking-normal">${item.date}</span>
+                <span class="text-[#7687A0] font-normal normal-case tracking-normal">${item.date}</span>
               </div>
-              <h3 class="font-serif-editorial text-xl leading-[1.28] text-[var(--ink-primary)] mb-2.5">
-                <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="hover:text-[var(--surface-authority)] transition-colors">
+              <h3 class="font-serif-editorial text-xl leading-[1.28] text-[#0E172A] mb-2.5">
+                <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="hover:text-[#0F4799] transition-colors">
                   ${item.title}
                 </a>
               </h3>
-              <p class="text-sm leading-[1.68] text-[var(--ink-secondary)] line-clamp-3">${item.excerpt}</p>
+              <p class="text-sm leading-[1.68] text-[#475569]">${item.excerpt}</p>
             </div>
           </div>
           <div class="px-6 sm:px-7 pb-6">
-            <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="inline-flex items-center gap-2 text-xs font-semibold text-[var(--ink-primary)] group-hover:text-[var(--surface-authority)] transition-colors">
+            <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="inline-flex items-center gap-1.5 text-xs font-semibold card-ink-accent text-[#0F4799] hover:underline underline-offset-4">
               <span>Baca Artikel</span>
-              <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
+              <span aria-hidden="true">&rarr;</span>
             </a>
           </div>
         </article>`
       )
       .join('');
+    window.RBI_CMS?.sync();
   }
 
   // 6. Articles Listing & Category Filter (artikel.html)
@@ -136,33 +137,34 @@ document.addEventListener('DOMContentLoaded', () => {
       articlesGrid.innerHTML = items
         .map(
           (item) => `
-          <article class="group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] hover:-translate-y-1 hover:shadow-[var(--shadow-float)] transition-all duration-300 flex flex-col justify-between">
+          <article class="surface-white-card group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] hover:-translate-y-1 hover:shadow-[var(--shadow-float)] transition-all duration-300 flex flex-col justify-between">
             <div>
-              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[var(--bg-warm)]">
+              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[#F5F9FF]">
                 <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
               </a>
               <div class="p-6 sm:p-7">
-                <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--surface-authority)] mb-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] card-ink-accent text-[#0F4799] mb-3">
                   <span>${item.category}</span>
-                  <span class="text-[var(--ink-muted)] font-normal normal-case tracking-normal">${item.date} · ${item.readTime}</span>
+                  <span class="text-[#7687A0] font-normal normal-case tracking-normal">${item.date} &middot; ${item.readTime}</span>
                 </div>
-                <h2 class="font-serif-editorial text-[22px] leading-[1.26] text-[var(--ink-primary)] mb-2.5">
-                  <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="hover:text-[var(--surface-authority)] transition-colors">
+                <h2 class="font-serif-editorial text-[22px] leading-[1.26] text-[#0E172A] mb-2.5">
+                  <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="hover:text-[#0F4799] transition-colors">
                     ${item.title}
                   </a>
                 </h2>
-                <p class="text-sm leading-[1.68] text-[var(--ink-secondary)]">${item.excerpt}</p>
+                <p class="text-sm leading-[1.68] text-[#475569]">${item.excerpt}</p>
               </div>
             </div>
             <div class="px-6 sm:px-7 pb-6 pt-2">
-              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="inline-flex items-center gap-2 text-xs font-semibold text-[var(--ink-primary)] group-hover:text-[var(--surface-authority)] transition-colors">
+              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="inline-flex items-center gap-1.5 text-xs font-semibold card-ink-accent text-[#0F4799] hover:underline underline-offset-4">
                 <span>Baca Selengkapnya</span>
-                <span class="transition-transform group-hover:translate-x-1" aria-hidden="true">→</span>
+                <span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </article>`
         )
         .join('');
+      window.RBI_CMS?.sync();
     };
 
     filterBtns.forEach((btn) => {
@@ -170,9 +172,9 @@ document.addEventListener('DOMContentLoaded', () => {
         const selected = btn.getAttribute('data-category-filter') || 'Semua';
         filterBtns.forEach((b) => {
           b.classList.remove('bg-[var(--surface-authority)]', 'text-white', 'border-[var(--surface-authority)]');
-          b.classList.add('bg-white', 'text-[var(--ink-secondary)]', 'border-[var(--border-hairline)]');
+          b.classList.add('bg-white', 'text-[#475569]', 'border-[var(--border-hairline)]');
         });
-        btn.classList.remove('bg-white', 'text-[var(--ink-secondary)]', 'border-[var(--border-hairline)]');
+        btn.classList.remove('bg-white', 'text-[#475569]', 'border-[var(--border-hairline)]');
         btn.classList.add('bg-[var(--surface-authority)]', 'text-white', 'border-[var(--surface-authority)]');
         renderArticles(selected);
       });
@@ -198,14 +200,14 @@ document.addEventListener('DOMContentLoaded', () => {
         <span>/</span>
         <a href="artikel.html" class="hover:text-[var(--ink-primary)]">Artikel</a>
         <span>/</span>
-        <span class="text-[var(--surface-authority)] font-medium">${article.category}</span>
+        <span class="text-[var(--surface-vibrant)] font-medium">${article.category}</span>
       </div>
 
       <div class="flex flex-wrap items-center gap-3 mb-4">
-        <span class="inline-flex items-center rounded-full border border-[var(--border-hairline)] bg-[var(--bg-soft)] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-[var(--surface-authority)]">
+        <span class="pill-adaptive inline-flex items-center rounded-full border border-[var(--border-hairline)] bg-[var(--bg-soft)] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-[var(--surface-authority)]">
           ${article.category}
         </span>
-        <span class="text-xs text-[var(--ink-muted)]">${article.date} · ${article.readTime}</span>
+        <span class="text-xs text-[var(--ink-muted)]">${article.date} &middot; ${article.readTime}</span>
       </div>
 
       <h1 class="font-serif-editorial text-[clamp(2rem,4vw,3.125rem)] leading-[1.12] tracking-[-0.02em] text-[var(--ink-primary)] mb-6 [text-wrap:balance]">
@@ -226,15 +228,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
       <div class="max-w-[68ch] mx-auto mt-12 pt-8 border-t border-[var(--border-hairline)] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div class="flex items-center gap-3.5">
-          <img src="assets/images/rubadi-executive-desk.jpg" alt="Rubadi, S.H." class="w-12 h-12 rounded-full object-cover object-top border border-[var(--border-hairline)]" />
+          <img src="assets/images/rubadi-portrait-navy.jpg" alt="Rubadi, S.H." class="w-12 h-12 rounded-full object-cover object-top border border-[var(--border-hairline)]" />
           <div>
             <p class="text-sm font-semibold text-[var(--ink-primary)]">Rubadi, S.H.</p>
-            <p class="text-xs text-[var(--ink-muted)]">Managing Partner — RBI LAW FIRM</p>
+            <p class="text-xs text-[var(--ink-muted)]">Managing Partner &mdash; RBI LAW FIRM</p>
           </div>
         </div>
         <a href="kontak.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--surface-authority)] hover:bg-[var(--surface-authority-hover)] text-white text-xs sm:text-sm font-medium px-5 py-3 min-h-[44px] transition-colors">
           <span>Konsultasikan Persoalan Anda</span>
-          <span aria-hidden="true">→</span>
+          <span aria-hidden="true">&rarr;</span>
         </a>
       </div>
     `;
@@ -244,28 +246,29 @@ document.addEventListener('DOMContentLoaded', () => {
       relatedGrid.innerHTML = related
         .map(
           (item) => `
-          <article class="group rounded-[22px] bg-white border border-[var(--border-hairline)] overflow-hidden hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+          <article class="surface-white-card group rounded-[22px] bg-white border border-[var(--border-hairline)] overflow-hidden hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
             <div>
-              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[var(--bg-soft)]">
+              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[#F5F9FF]">
                 <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
               </a>
               <div class="p-5">
-                <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--surface-authority)] mb-2">${item.category}</span>
-                <h3 class="font-serif-editorial text-lg leading-[1.3] text-[var(--ink-primary)] mb-2">
-                  <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="hover:text-[var(--surface-authority)] transition-colors">${item.title}</a>
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.1em] card-ink-accent text-[#0F4799] mb-2">${item.category}</span>
+                <h3 class="font-serif-editorial text-lg leading-[1.3] text-[#0E172A] mb-2">
+                  <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="hover:text-[#0F4799] transition-colors">${item.title}</a>
                 </h3>
-                <p class="text-xs text-[var(--ink-muted)]">${item.date}</p>
+                <p class="text-xs text-[#7687A0]">${item.date}</p>
               </div>
             </div>
             <div class="px-5 pb-5">
-              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--surface-authority)] hover:underline underline-offset-4">
-                <span>Baca Artikel</span><span>→</span>
+              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="inline-flex items-center gap-1.5 text-xs font-semibold card-ink-accent text-[#0F4799] hover:underline underline-offset-4">
+                <span>Baca Artikel</span><span aria-hidden="true">&rarr;</span>
               </a>
             </div>
           </article>`
         )
         .join('');
     }
+    window.RBI_CMS?.sync();
   }
 
   // 8. Contact Form Prefill & WhatsApp Consultation Submission (kontak.html)

@@ -3,36 +3,41 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Tim Kami â€” RBI LAW FIRM</title>
-  <meta name="description" content="Tim Profesional RBI LAW FIRM dipimpin oleh Rubadi, S.H. selaku Managing Partner â€” Advokat, Pengacara Pajak & Penasehat Hukum." />
+  <title>Tim Kami &mdash; RBI LAW FIRM</title>
+  <meta name="description" content="Tim Profesional RBI LAW FIRM dipimpin oleh Rubadi, S.H. selaku Managing Partner: Advokat, Pengacara Pajak & Penasehat Hukum." />
   <link rel="icon" type="image/jpeg" href="assets/images/logo-rbi.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="assets/js/cms-runtime.js"></script>
 </head>
 <body class="bg-[var(--bg-canvas)] text-[var(--ink-primary)] antialiased">
 
   <!-- NAVBAR -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[var(--border-hairline)]">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 sm:h-[88px] lg:h-24 flex items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center shrink-0 py-1" aria-label="RBI LAW FIRM â€” Beranda">
+  <header class="site-navbar sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[var(--border-hairline)]">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 sm:h-[88px] lg:h-24 flex items-center justify-between gap-3">
+      <a href="index.html" class="flex items-center shrink-0 py-1" aria-label="RBI LAW FIRM Beranda">
         <img src="assets/images/logo-rbi.jpg" alt="RBI LAW FIRM" class="h-14 w-14 sm:h-16 sm:w-16 lg:h-[74px] lg:w-[74px] rounded-full object-contain bg-white shadow-[0_3px_12px_rgba(15,71,153,0.12)]" />
       </a>
       <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-[var(--ink-secondary)]" aria-label="Navigasi Utama">
-        <a href="index.html" class="hover:text-[var(--surface-authority)] transition-colors">Beranda</a>
-        <a href="tentang-kami.html" class="hover:text-[var(--surface-authority)] transition-colors">Tentang Kami</a>
-        <a href="layanan-hukum.html" class="hover:text-[var(--surface-authority)] transition-colors">Layanan Hukum</a>
-        <a href="tim-kami.html" class="text-[var(--surface-authority)] font-semibold">Tim Kami</a>
-        <a href="artikel.html" class="hover:text-[var(--surface-authority)] transition-colors">Artikel</a>
-        <a href="kontak.html" class="hover:text-[var(--surface-authority)] transition-colors">Kontak</a>
+        <a href="index.html" class="hover:text-[var(--ink-primary)] transition-colors">Beranda</a>
+        <a href="tentang-kami.html" class="hover:text-[var(--ink-primary)] transition-colors">Tentang Kami</a>
+        <a href="layanan-hukum.html" class="hover:text-[var(--ink-primary)] transition-colors">Layanan Hukum</a>
+        <a href="tim-kami.html" class="text-[var(--ink-primary)] font-semibold underline decoration-[var(--surface-vibrant)] decoration-2 underline-offset-8">Tim Kami</a>
+        <a href="artikel.html" class="hover:text-[var(--ink-primary)] transition-colors">Artikel</a>
+        <a href="kontak.html" class="hover:text-[var(--ink-primary)] transition-colors">Kontak</a>
       </nav>
-      <div class="flex items-center gap-2.5">
+      <div class="flex items-center gap-2 sm:gap-2.5" data-no-cms>
+        <button type="button" data-theme-toggle class="pill-adaptive inline-flex items-center gap-2 rounded-full border border-[var(--border-hairline)] bg-[var(--bg-soft)] hover:bg-[var(--bg-warm)] text-[var(--ink-primary)] text-xs font-semibold px-3 sm:px-3.5 py-2 min-h-[40px] transition-colors" aria-label="Ganti warna tema" aria-pressed="false">
+          <span data-theme-dot class="w-3 h-3 rounded-full border shrink-0" style="background-color:#0F4799;border-color:#93C5FD;"></span>
+          <span data-theme-label class="whitespace-nowrap">Tema Biru</span>
+        </button>
         <a href="kontak.html" class="hidden md:inline-flex items-center gap-2 rounded-full bg-[var(--surface-authority)] hover:bg-[var(--surface-authority-hover)] text-white text-xs sm:text-[13px] font-medium px-5 py-2.5 transition-all">
-          <span>Konsultasikan</span><span>â†’</span>
+          <span>Konsultasikan</span><span aria-hidden="true">&rarr;</span>
         </a>
-        <button type="button" id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-[var(--border-hairline)] text-[var(--surface-authority)]" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
+        <button type="button" id="mobile-menu-btn" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full border border-[var(--border-hairline)] text-[var(--ink-primary)]" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-drawer">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24"><path stroke-linecap="round" d="M4 8h16M4 16h16" /></svg>
         </button>
       </div>
@@ -40,26 +45,28 @@
   </header>
 
   <!-- MOBILE DRAWER -->
-  <div id="mobile-drawer" class="fixed inset-0 z-[60] hidden lg:hidden" role="dialog" aria-modal="true" aria-label="Menu Navigasi">
-    <div id="mobile-drawer-backdrop" class="absolute inset-0 bg-slate-950/35 backdrop-blur-xs opacity-0 transition-opacity duration-300"></div>
+  <div id="mobile-drawer" class="fixed inset-0 z-[60] hidden lg:hidden" role="dialog" aria-modal="true" aria-label="Menu Navigasi" data-no-cms>
+    <div id="mobile-drawer-backdrop" class="absolute inset-0 bg-slate-950/40 backdrop-blur-xs opacity-0 transition-opacity duration-300"></div>
     <div id="mobile-drawer-panel" class="absolute right-0 top-0 bottom-0 w-[86%] max-w-sm bg-white shadow-2xl translate-x-full transition-transform duration-300 ease-out flex flex-col justify-between p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
       <div>
         <div class="flex items-center justify-between pb-5 border-b border-[var(--border-hairline)]">
           <img src="assets/images/logo-rbi.jpg" alt="RBI LAW FIRM" class="h-12 w-12 rounded-full object-contain bg-white" />
-          <button type="button" id="mobile-drawer-close" class="w-11 h-11 rounded-full border border-[var(--border-hairline)] flex items-center justify-center" aria-label="Tutup menu">âœ•</button>
+          <button type="button" id="mobile-drawer-close" class="w-11 h-11 rounded-full border border-[var(--border-hairline)] flex items-center justify-center text-[var(--ink-primary)]" aria-label="Tutup menu">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" d="M6 6l12 12M18 6L6 18" /></svg>
+          </button>
         </div>
         <nav class="mt-4 flex flex-col divide-y divide-[var(--border-hairline)]/70">
-          <a href="index.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Beranda</span><span class="text-[var(--ink-muted)]">â†’</span></a>
-          <a href="tentang-kami.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Tentang Kami</span><span class="text-[var(--ink-muted)]">â†’</span></a>
-          <a href="layanan-hukum.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Layanan Hukum</span><span class="text-[var(--ink-muted)]">â†’</span></a>
-          <a href="tim-kami.html" class="py-4 text-base font-semibold text-[var(--surface-authority)] flex items-center justify-between" data-drawer-link><span>Tim Kami</span><span>â†’</span></a>
-          <a href="artikel.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Artikel</span><span class="text-[var(--ink-muted)]">â†’</span></a>
-          <a href="kontak.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Kontak</span><span class="text-[var(--ink-muted)]">â†’</span></a>
+          <a href="index.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Beranda</span><span class="text-[var(--ink-muted)]">&rarr;</span></a>
+          <a href="tentang-kami.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Tentang Kami</span><span class="text-[var(--ink-muted)]">&rarr;</span></a>
+          <a href="layanan-hukum.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Layanan Hukum</span><span class="text-[var(--ink-muted)]">&rarr;</span></a>
+          <a href="tim-kami.html" class="py-4 text-base font-semibold text-[var(--surface-vibrant)] flex items-center justify-between" data-drawer-link><span>Tim Kami</span><span>&rarr;</span></a>
+          <a href="artikel.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Artikel</span><span class="text-[var(--ink-muted)]">&rarr;</span></a>
+          <a href="kontak.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Kontak</span><span class="text-[var(--ink-muted)]">&rarr;</span></a>
         </nav>
       </div>
       <div class="pt-5 border-t border-[var(--border-hairline)]">
         <a href="kontak.html" data-drawer-link class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-[var(--surface-authority)] text-white text-sm font-medium py-3.5 min-h-[48px]">
-          <span>Konsultasikan Permasalahan Anda</span><span>â†’</span>
+          <span>Konsultasikan Permasalahan Anda</span><span>&rarr;</span>
         </a>
       </div>
     </div>
@@ -69,30 +76,28 @@
     <!-- PAGE HEADER -->
     <section class="bg-[var(--bg-canvas)] pt-10 pb-10 sm:pt-14 sm:pb-12">
       <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <span class="inline-block rounded-full border border-[var(--border-hairline)] bg-[var(--bg-soft)] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--surface-authority)] mb-5">
+        <span class="pill-adaptive inline-block rounded-full border border-[var(--border-hairline)] bg-[var(--bg-soft)] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--surface-authority)] mb-5">
           Tim &amp; Pimpinan
         </span>
         <h1 class="font-serif-editorial text-[clamp(2.125rem,4.5vw,3.75rem)] leading-[1.09] tracking-[-0.02em] text-[var(--ink-primary)] max-w-3xl [text-wrap:balance]">
-          Tim Profesional <span class="text-[var(--surface-authority)]">RBI LAW FIRM</span>
+          Tim Profesional <span class="text-[var(--surface-vibrant)]">RBI LAW FIRM</span>
         </h1>
       </div>
     </section>
 
-    <!-- MANAGING PARTNER SPOTLIGHT (100% FULL FRAME PORTRAIT â€” ZERO BOTTOM CROP) -->
+    <!-- MANAGING PARTNER SPOTLIGHT (100% FULL FRAME PORTRAIT) -->
     <section class="bg-[var(--bg-canvas)] pb-16 sm:pb-24" data-reveal>
       <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div class="rounded-[24px] lg:rounded-[32px] bg-[var(--bg-soft)] border border-[var(--border-hairline)] p-6 sm:p-10 lg:p-14 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
 
-          <!-- Centerpiece Executive Portrait FULL FRAME -->
           <div class="lg:col-span-5 flex justify-center">
             <div class="w-full max-w-[310px] sm:max-w-[340px] rounded-2xl lg:rounded-[24px] overflow-hidden bg-[#0A1F40] shadow-[var(--shadow-float)] border border-[var(--border-hairline)]">
               <img src="assets/images/rubadi-executive-desk.jpg"
-                   alt="Rubadi, S.H. â€” Managing Partner RBI LAW FIRM"
+                   alt="Rubadi, S.H. - Managing Partner RBI LAW FIRM"
                    class="w-full h-auto block" />
             </div>
           </div>
 
-          <!-- Profile Bio & 3-Role Breakdown -->
           <div class="lg:col-span-7">
             <span class="inline-flex items-center gap-2 rounded-full bg-[var(--surface-authority)] text-white px-4 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] mb-4">
               Managing Partner
@@ -104,37 +109,36 @@
               RBI LAW FIRM dipimpin oleh Rubadi, S.H., yang menjadi bagian dari komitmen firma dalam menghadirkan layanan hukum profesional, berintegritas, dan berorientasi pada kepentingan klien.
             </p>
 
-            <!-- 3 Clear Functional Roles -->
+            <!-- 3 Functional Roles -->
             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-7">
-              <div class="rounded-2xl bg-[var(--surface-authority)] text-white p-4">
+              <div class="rounded-2xl bg-[#0F4799] text-white p-4 border border-white/15">
                 <p class="text-xs font-bold mb-1">Advokat</p>
                 <p class="text-[11px] leading-relaxed text-blue-100">Mewakili &amp; membela hak klien dalam litigasi perdata, pidana, serta sengketa.</p>
               </div>
-              <div class="rounded-2xl bg-white border border-[var(--border-hairline)] p-4">
-                <p class="text-xs font-bold text-[var(--surface-authority)] mb-1">Pengacara Pajak</p>
-                <p class="text-[11px] leading-relaxed text-[var(--ink-secondary)]">Pendampingan SP2DK, pemeriksaan, keberatan &amp; banding sengketa pajak.</p>
+              <div class="surface-white-card rounded-2xl bg-white border border-[var(--border-hairline)] p-4">
+                <p class="card-ink-accent text-xs font-bold text-[#0F4799] mb-1">Pengacara Pajak</p>
+                <p class="text-[11px] leading-relaxed text-[#475569]">Pendampingan SP2DK, pemeriksaan, keberatan &amp; banding sengketa pajak.</p>
               </div>
-              <div class="rounded-2xl bg-white border border-[var(--border-hairline)] p-4">
-                <p class="text-xs font-bold text-[var(--surface-authority)] mb-1">Penasehat Hukum</p>
-                <p class="text-[11px] leading-relaxed text-[var(--ink-secondary)]">Kajian legal preventif, legal opinion, kontrak &amp; pendampingan bisnis.</p>
+              <div class="rounded-2xl bg-[#0F4799] text-white p-4 border border-white/15">
+                <p class="text-xs font-bold mb-1">Penasehat Hukum</p>
+                <p class="text-[11px] leading-relaxed text-blue-100">Kajian legal preventif, legal opinion, kontrak &amp; pendampingan bisnis.</p>
               </div>
             </div>
 
-            <!-- Structured Credentials Note -->
-            <div class="rounded-2xl bg-white border border-[var(--border-hairline)] p-5 mb-7">
-              <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--surface-authority)] mb-1.5">
+            <div class="surface-white-card rounded-2xl bg-white border border-[var(--border-hairline)] p-5 mb-7">
+              <p class="card-ink-accent text-xs font-semibold uppercase tracking-[0.12em] text-[#0F4799] mb-1.5">
                 Rekam Jejak &amp; Data Resmi
               </p>
-              <p class="text-xs italic text-[var(--ink-muted)] leading-relaxed">
+              <p class="text-xs italic text-[#475569] leading-relaxed">
                 Profil pendidikan, pengalaman, sertifikasi, organisasi profesi, dan rekam jejak resmi dapat ditambahkan setelah data resmi tersedia.
               </p>
             </div>
 
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <a href="kontak.html" class="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--surface-authority)] hover:bg-[var(--surface-authority-hover)] text-white text-sm font-medium px-6 py-3.5 min-h-[46px] transition-colors">
-                <span>Jadwalkan Konsultasi</span><span>â†’</span>
+                <span>Jadwalkan Konsultasi</span><span aria-hidden="true">&rarr;</span>
               </a>
-              <a href="layanan-hukum.html" class="inline-flex items-center justify-center rounded-full border border-[var(--border-hairline)] bg-white hover:bg-[var(--bg-warm)] text-[var(--surface-authority)] text-sm font-semibold px-6 py-3.5 min-h-[46px] transition-colors">
+              <a href="layanan-hukum.html" class="btn-outline-adaptive inline-flex items-center justify-center rounded-full border border-[var(--border-hairline)] bg-white hover:bg-[var(--bg-warm)] text-[var(--surface-authority)] text-sm font-semibold px-6 py-3.5 min-h-[46px] transition-colors">
                 <span>Lihat Bidang Layanan</span>
               </a>
             </div>
@@ -144,7 +148,7 @@
       </div>
     </section>
 
-    <!-- STAGGERED REAL DOCUMENTARY GALLERY (NO office room photo!) -->
+    <!-- FULL-FRAME REAL DOCUMENTARY GALLERY -->
     <section class="bg-[var(--bg-warm)] py-16 sm:py-24 rounded-t-[28px] lg:rounded-t-[40px]" data-reveal>
       <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
         <div class="mb-10">
@@ -155,19 +159,19 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
-          <figure class="rounded-2xl overflow-hidden bg-white border border-[var(--border-hairline)] shadow-[var(--shadow-subtle)]">
-            <img src="assets/images/rubadi-portrait-navy.jpg" alt="Rubadi, S.H. â€” Managing Partner RBI LAW FIRM" class="w-full h-auto block" loading="lazy" />
-            <figcaption class="p-4 text-xs font-medium text-[var(--ink-secondary)]">Rubadi, S.H. â€” Managing Partner</figcaption>
+          <figure class="surface-white-card rounded-2xl overflow-hidden bg-white border border-[var(--border-hairline)] shadow-[var(--shadow-subtle)]">
+            <img src="assets/images/rubadi-portrait-navy.jpg" alt="Rubadi, S.H. - Managing Partner RBI LAW FIRM" class="w-full h-auto block" loading="lazy" />
+            <figcaption class="p-4 text-xs font-medium text-[#475569]">Rubadi, S.H. &mdash; Managing Partner</figcaption>
           </figure>
 
-          <figure class="rounded-2xl overflow-hidden bg-white border border-[var(--border-hairline)] shadow-[var(--shadow-subtle)]">
+          <figure class="surface-white-card rounded-2xl overflow-hidden bg-white border border-[var(--border-hairline)] shadow-[var(--shadow-subtle)]">
             <img src="assets/images/rubadi-podium-peradi.jpg" alt="Forum Profesi Advokat" class="w-full h-auto block" loading="lazy" />
-            <figcaption class="p-4 text-xs font-medium text-[var(--ink-secondary)]">Forum &amp; Aktivitas Organisasi Profesi</figcaption>
+            <figcaption class="p-4 text-xs font-medium text-[#475569]">Forum &amp; Aktivitas Organisasi Profesi</figcaption>
           </figure>
 
-          <figure class="rounded-2xl overflow-hidden bg-white border border-[var(--border-hairline)] shadow-[var(--shadow-subtle)]">
+          <figure class="surface-white-card rounded-2xl overflow-hidden bg-white border border-[var(--border-hairline)] shadow-[var(--shadow-subtle)]">
             <img src="assets/images/rubadi-client-handshake.jpg" alt="Pertemuan dan Kemitraan Klien" class="w-full h-auto block" loading="lazy" />
-            <figcaption class="p-4 text-xs font-medium text-[var(--ink-secondary)]">Komunikasi &amp; Kemitraan Klien</figcaption>
+            <figcaption class="p-4 text-xs font-medium text-[#475569]">Komunikasi &amp; Kemitraan Klien</figcaption>
           </figure>
         </div>
       </div>
@@ -185,26 +189,29 @@
           <p class="text-sm leading-[1.7] text-[var(--ink-secondary)] max-w-sm">Pendampingan hukum profesional dengan mengedepankan integritas, komitmen, dan kepercayaan.</p>
         </div>
         <div class="md:col-span-4">
-          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--surface-authority)] mb-4">Menu</p>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--surface-vibrant)] mb-4">Menu</p>
           <ul class="grid grid-cols-2 gap-y-2.5 gap-x-4 text-sm text-[var(--ink-secondary)]">
-            <li><a href="index.html" class="hover:text-[var(--surface-authority)]">Beranda</a></li>
-            <li><a href="tentang-kami.html" class="hover:text-[var(--surface-authority)]">Tentang Kami</a></li>
-            <li><a href="layanan-hukum.html" class="hover:text-[var(--surface-authority)]">Layanan Hukum</a></li>
-            <li><a href="tim-kami.html" class="hover:text-[var(--surface-authority)]">Tim Kami</a></li>
-            <li><a href="artikel.html" class="hover:text-[var(--surface-authority)]">Artikel</a></li>
-            <li><a href="kontak.html" class="hover:text-[var(--surface-authority)]">Kontak</a></li>
+            <li><a href="index.html" class="hover:text-[var(--ink-primary)]">Beranda</a></li>
+            <li><a href="tentang-kami.html" class="hover:text-[var(--ink-primary)]">Tentang Kami</a></li>
+            <li><a href="layanan-hukum.html" class="hover:text-[var(--ink-primary)]">Layanan Hukum</a></li>
+            <li><a href="tim-kami.html" class="hover:text-[var(--ink-primary)]">Tim Kami</a></li>
+            <li><a href="artikel.html" class="hover:text-[var(--ink-primary)]">Artikel</a></li>
+            <li><a href="kontak.html" class="hover:text-[var(--ink-primary)]">Kontak</a></li>
           </ul>
         </div>
         <div class="md:col-span-3">
-          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--surface-authority)] mb-4">Kontak</p>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--surface-vibrant)] mb-4">Kontak</p>
           <div class="space-y-2.5 text-sm text-[var(--ink-secondary)]">
-            <p><a href="https://wa.me/628115449000" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--surface-authority)] underline underline-offset-4">08115449000</a></p>
-            <p><a href="mailto:lawfirmrbi@gmail.com" class="hover:text-[var(--surface-authority)] underline underline-offset-4 break-all">lawfirmrbi@gmail.com</a></p>
+            <p><a href="https://wa.me/628115449000" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--ink-primary)] underline underline-offset-4">08115449000</a></p>
+            <p><a href="mailto:lawfirmrbi@gmail.com" class="hover:text-[var(--ink-primary)] underline underline-offset-4 break-all">lawfirmrbi@gmail.com</a></p>
           </div>
         </div>
       </div>
       <div class="pt-6 flex flex-col gap-3 text-xs text-[var(--ink-muted)]">
-        <p class="font-medium text-[var(--ink-primary)]">Â© <span id="current-year">2026</span> RBI LAW FIRM. All Rights Reserved.</p>
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <p class="font-medium text-[var(--ink-primary)]">&copy; <span id="current-year">2026</span> RBI LAW FIRM. All Rights Reserved.</p>
+          <a href="admin/" class="text-[11px] text-[var(--ink-muted)] hover:text-[var(--ink-primary)] underline underline-offset-4" data-no-cms>Panel Admin</a>
+        </div>
         <p class="leading-relaxed max-w-4xl">Disclaimer: Informasi pada website ini disediakan untuk tujuan informasi umum dan bukan merupakan pendapat hukum untuk perkara tertentu.</p>
       </div>
     </div>
