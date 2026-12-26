@@ -1,27 +1,27 @@
 :root {
-  /* RBI LAW FIRM — Clean White & Royal Blue (Biru Putih) Executive Minimalism */
+  /* RBI LAW FIRM — Balanced White & Royal Blue (55% White / 30% Royal & Cobalt Blue / 15% Soft Sky) */
   --bg-canvas: #FFFFFF;
-  --bg-warm: #F1F5FB;         /* Ultra-clean soft ice-blue surface replacing warm beige */
-  --bg-soft: #F7FAFE;         /* Crisp cool studio tint */
-  --surface-authority: #114388;       /* Deep Royal Blue harmonized with official RBI logo */
-  --surface-authority-hover: #0B3166;
-  --surface-dock: #0E2242;    /* Deep executive midnight navy */
+  --bg-warm: #EEF4FD;               /* Crisp cool sky-blue tint for breathing alternation */
+  --bg-soft: #F5F9FF;               /* Ultra-clean blue-tinted studio card surface */
+  --surface-authority: #0F4799;     /* Signature Royal Blue matching RBI LAW FIRM logo */
+  --surface-authority-hover: #0B3575;
+  --surface-vibrant: #1A62CC;       /* Lively Cobalt Blue for dual-tone highlights & numbers */
+  --surface-dock: #0A2552;          /* Deep Executive Navy */
 
-  --ink-primary: #0F172A;     /* Deep slate-navy ink */
-  --ink-secondary: #475569;   /* Clean readable slate */
-  --ink-muted: #7C8BA1;       /* Refined cool muted blue-gray */
-  --accent-blue: #1D5DC6;     /* Crisp cobalt accent */
-  --accent-soft: #B8D2F4;     /* Light sky-blue dual-tone on dark blue banners */
-  --accent-gold: #C2A368;     /* Subtle echo of the 3 stars in RBI logo */
+  --ink-primary: #0E172A;           /* Crisp slate-navy ink */
+  --ink-secondary: #475569;         /* Clean readable slate */
+  --ink-muted: #7687A0;             /* Refined cool blue-gray */
+  --accent-soft: #BAD4FA;           /* Soft ice-blue text on royal blue surfaces */
+  --accent-gold: #C2A368;           /* Subtle nod to the 3 gold stars in RBI logo */
   --accent-status: #10B981;
 
-  --border-hairline: #E2E9F3;
+  --border-hairline: #DCE7F7;
   --radius-card: 24px;
   --radius-inner: 16px;
   --radius-pill: 9999px;
 
-  --shadow-subtle: 0 2px 14px -2px rgba(17, 67, 136, 0.06);
-  --shadow-float: 0 20px 44px -14px rgba(17, 67, 136, 0.14);
+  --shadow-subtle: 0 4px 18px -4px rgba(15, 71, 153, 0.08);
+  --shadow-float: 0 22px 46px -14px rgba(15, 71, 153, 0.18);
   --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -41,6 +41,34 @@ body {
 
 .tabular-nums {
   font-variant-numeric: tabular-nums;
+}
+
+/* Whisper-subtle architectural geometric grid behind hero (Homely-inspired depth on white canvas) */
+.bg-grid-legal {
+  background-image:
+    linear-gradient(to right, rgba(15, 71, 153, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 71, 153, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+/* Continuous editorial marquee strip (BASIC®-inspired dynamic movement) */
+@keyframes rbi-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: rbi-marquee 30s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
 }
 
 /* Hide scrollbars cleanly for horizontal pill filters on mobile */
@@ -66,6 +94,12 @@ body {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .marquee-track {
+    animation: none;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
   }
   [data-reveal] {
     opacity: 1;
@@ -105,7 +139,7 @@ body {
 }
 
 .article-prose blockquote {
-  border-left: 2px solid var(--surface-authority);
+  border-left: 3px solid var(--surface-authority);
   padding-left: 1.25rem;
   margin: 1.75rem 0;
   font-family: 'Newsreader', Georgia, serif;
