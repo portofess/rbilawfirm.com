@@ -15,22 +15,18 @@
 <body class="bg-[var(--bg-canvas)] text-[var(--ink-primary)] antialiased">
 
   <!-- NAVBAR -->
-  <header class="sticky top-0 z-50 bg-white/88 backdrop-blur-md border-b border-[var(--border-hairline)]/70">
-    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-16 lg:h-20 flex items-center justify-between gap-4">
-      <a href="index.html" class="flex items-center gap-3 min-w-0">
-        <img src="assets/images/logo-rbi.jpg" alt="Logo RBI LAW FIRM" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover border border-[var(--border-hairline)] shrink-0" />
-        <div class="min-w-0">
-          <span class="block text-sm sm:text-[15px] font-bold tracking-[-0.015em] text-[var(--ink-primary)] truncate">RBI LAW FIRM</span>
-          <span class="hidden sm:block text-[11px] text-[var(--ink-muted)] leading-none mt-0.5 truncate">Advocates · Legal Consultants</span>
-        </div>
+  <header class="sticky top-0 z-50 bg-white/92 backdrop-blur-md border-b border-[var(--border-hairline)]/80">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 sm:h-[88px] lg:h-24 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center shrink-0 py-1" aria-label="RBI LAW FIRM — Beranda">
+        <img src="assets/images/logo-rbi.jpg" alt="RBI LAW FIRM" class="h-14 w-14 sm:h-16 sm:w-16 lg:h-[74px] lg:w-[74px] rounded-full object-contain bg-white shadow-[0_2px_10px_rgba(17,67,136,0.10)]" />
       </a>
       <nav class="hidden lg:flex items-center gap-7 text-[13px] font-medium text-[var(--ink-secondary)]" aria-label="Navigasi Utama">
-        <a href="index.html" class="hover:text-[var(--ink-primary)] transition-colors">Beranda</a>
-        <a href="tentang-kami.html" class="hover:text-[var(--ink-primary)] transition-colors">Tentang Kami</a>
-        <a href="layanan-hukum.html" class="text-[var(--ink-primary)] font-semibold">Layanan Hukum</a>
-        <a href="tim-kami.html" class="hover:text-[var(--ink-primary)] transition-colors">Tim Kami</a>
-        <a href="artikel.html" class="hover:text-[var(--ink-primary)] transition-colors">Artikel</a>
-        <a href="kontak.html" class="hover:text-[var(--ink-primary)] transition-colors">Kontak</a>
+        <a href="index.html" class="hover:text-[var(--surface-authority)] transition-colors">Beranda</a>
+        <a href="tentang-kami.html" class="hover:text-[var(--surface-authority)] transition-colors">Tentang Kami</a>
+        <a href="layanan-hukum.html" class="text-[var(--surface-authority)] font-semibold">Layanan Hukum</a>
+        <a href="tim-kami.html" class="hover:text-[var(--surface-authority)] transition-colors">Tim Kami</a>
+        <a href="artikel.html" class="hover:text-[var(--surface-authority)] transition-colors">Artikel</a>
+        <a href="kontak.html" class="hover:text-[var(--surface-authority)] transition-colors">Kontak</a>
       </nav>
       <div class="flex items-center gap-2.5">
         <a href="kontak.html" class="hidden md:inline-flex items-center gap-2 rounded-full bg-[var(--surface-authority)] hover:bg-[var(--surface-authority-hover)] text-white text-xs sm:text-[13px] font-medium px-5 py-2.5 transition-all">
@@ -45,14 +41,14 @@
 
   <!-- MOBILE DRAWER -->
   <div id="mobile-drawer" class="fixed inset-0 z-[60] hidden lg:hidden" role="dialog" aria-modal="true" aria-label="Menu Navigasi">
-    <div id="mobile-drawer-backdrop" class="absolute inset-0 bg-black/30 backdrop-blur-xs opacity-0 transition-opacity duration-300"></div>
+    <div id="mobile-drawer-backdrop" class="absolute inset-0 bg-slate-950/35 backdrop-blur-xs opacity-0 transition-opacity duration-300"></div>
     <div id="mobile-drawer-panel" class="absolute right-0 top-0 bottom-0 w-[86%] max-w-sm bg-white shadow-2xl translate-x-full transition-transform duration-300 ease-out flex flex-col justify-between p-6 pb-[max(1.5rem,env(safe-area-inset-bottom))]">
       <div>
         <div class="flex items-center justify-between pb-5 border-b border-[var(--border-hairline)]">
-          <span class="text-sm font-bold text-[var(--ink-primary)]">RBI LAW FIRM</span>
+          <img src="assets/images/logo-rbi.jpg" alt="RBI LAW FIRM" class="h-12 w-12 rounded-full object-contain bg-white" />
           <button type="button" id="mobile-drawer-close" class="w-11 h-11 rounded-full border border-[var(--border-hairline)] flex items-center justify-center" aria-label="Tutup menu">✕</button>
         </div>
-        <nav class="mt-4 flex flex-col divide-y divide-[var(--border-hairline)]/60">
+        <nav class="mt-4 flex flex-col divide-y divide-[var(--border-hairline)]/70">
           <a href="index.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Beranda</span><span class="text-[var(--ink-muted)]">→</span></a>
           <a href="tentang-kami.html" class="py-4 text-base font-medium text-[var(--ink-primary)] flex items-center justify-between" data-drawer-link><span>Tentang Kami</span><span class="text-[var(--ink-muted)]">→</span></a>
           <a href="layanan-hukum.html" class="py-4 text-base font-semibold text-[var(--surface-authority)] flex items-center justify-between" data-drawer-link><span>Layanan Hukum</span><span>→</span></a>
@@ -71,35 +67,47 @@
 
   <main>
     <!-- PAGE HEADER -->
-    <section class="bg-[var(--bg-canvas)] pt-12 pb-14 sm:pt-16 sm:pb-20 border-b border-[var(--border-hairline)]/60">
-      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <span class="inline-block rounded-full border border-[var(--border-hairline)] bg-[var(--bg-soft)] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--ink-secondary)] mb-5">
-          Layanan Hukum Kami
-        </span>
-        <h1 class="font-serif-editorial text-[clamp(2.125rem,4.5vw,3.75rem)] leading-[1.09] tracking-[-0.02em] text-[var(--ink-primary)] max-w-4xl mb-5 [text-wrap:balance]">
-          Pendampingan Hukum untuk Berbagai Kebutuhan.
-        </h1>
-        <p class="text-base sm:text-lg leading-[1.72] text-[var(--ink-secondary)] max-w-2xl">
-          Kami memahami bahwa setiap persoalan memiliki karakteristik dan kebutuhan penanganan yang berbeda. RBI LAW FIRM menyediakan layanan hukum yang dirancang untuk membantu klien memperoleh pemahaman dan pendampingan yang tepat.
-        </p>
+    <section class="bg-[var(--bg-canvas)] pt-10 pb-14 sm:pt-14 sm:pb-20 border-b border-[var(--border-hairline)]/70">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7">
+          <span class="inline-block rounded-full border border-[var(--border-hairline)] bg-[var(--bg-soft)] px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--surface-authority)] mb-5">
+            Layanan Hukum Kami
+          </span>
+          <h1 class="font-serif-editorial text-[clamp(2.125rem,4.5vw,3.625rem)] leading-[1.09] tracking-[-0.02em] text-[var(--ink-primary)] mb-5 [text-wrap:balance]">
+            Pendampingan Hukum untuk Berbagai Kebutuhan.
+          </h1>
+          <p class="text-base sm:text-lg leading-[1.72] text-[var(--ink-secondary)] max-w-2xl">
+            Kami memahami bahwa setiap persoalan memiliki karakteristik dan kebutuhan penanganan yang berbeda. RBI LAW FIRM menyediakan layanan hukum yang dirancang untuk membantu klien memperoleh pemahaman dan pendampingan yang tepat.
+          </p>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="rounded-[24px] overflow-hidden border border-[var(--border-hairline)] shadow-[var(--shadow-subtle)] aspect-[16/10] bg-[var(--bg-soft)]">
+            <img src="assets/images/legal-scales-minimal.jpg" alt="Layanan Hukum RBI LAW FIRM" class="w-full h-full object-cover" />
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- 6 DETAILED SERVICES A–F -->
+    <!-- 6 DETAILED SERVICES A–F WITH REAL PHOTOGRAPHY -->
     <section class="bg-[var(--bg-warm)] py-16 sm:py-24" data-reveal>
       <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-7">
 
           <!-- A -->
-          <article class="rounded-[24px] bg-white p-7 sm:p-9 border border-black/[0.04] shadow-[var(--shadow-subtle)] flex flex-col justify-between">
+          <article class="group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-5">A</span>
-              <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Konsultasi Hukum</h2>
-              <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
-                Layanan konsultasi untuk membantu individu maupun badan usaha memahami aspek hukum, risiko, dan alternatif langkah yang dapat ditempuh.
-              </p>
+              <div class="aspect-[16/9] overflow-hidden bg-[var(--bg-soft)]">
+                <img src="assets/images/legal-office-consultation.jpg" alt="Konsultasi Hukum" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+              </div>
+              <div class="p-7 sm:p-8">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-4">A</span>
+                <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Konsultasi Hukum</h2>
+                <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
+                  Layanan konsultasi untuk membantu individu maupun badan usaha memahami aspek hukum, risiko, dan alternatif langkah yang dapat ditempuh.
+                </p>
+              </div>
             </div>
-            <div class="mt-8 pt-5 border-t border-[var(--border-hairline)]/70">
+            <div class="px-7 sm:px-8 pb-7 pt-4 border-t border-[var(--border-hairline)]/70">
               <a href="kontak.html?layanan=Konsultasi%20Hukum" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--surface-authority)] hover:underline underline-offset-4 min-h-[44px]">
                 <span>Konsultasikan Kebutuhan Anda</span><span aria-hidden="true">→</span>
               </a>
@@ -107,15 +115,20 @@
           </article>
 
           <!-- B -->
-          <article class="rounded-[24px] bg-white p-7 sm:p-9 border border-black/[0.04] shadow-[var(--shadow-subtle)] flex flex-col justify-between">
+          <article class="group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-5">B</span>
-              <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Litigasi dan Penyelesaian Sengketa</h2>
-              <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
-                Pendampingan hukum dalam proses penyelesaian sengketa melalui jalur litigasi maupun mekanisme penyelesaian sengketa lainnya sesuai ketentuan yang berlaku.
-              </p>
+              <div class="aspect-[16/9] overflow-hidden bg-[var(--bg-soft)]">
+                <img src="assets/images/article-pidana-courtroom.jpg" alt="Litigasi dan Penyelesaian Sengketa" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+              </div>
+              <div class="p-7 sm:p-8">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-4">B</span>
+                <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Litigasi dan Penyelesaian Sengketa</h2>
+                <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
+                  Pendampingan hukum dalam proses penyelesaian sengketa melalui jalur litigasi maupun mekanisme penyelesaian sengketa lainnya sesuai ketentuan yang berlaku.
+                </p>
+              </div>
             </div>
-            <div class="mt-8 pt-5 border-t border-[var(--border-hairline)]/70">
+            <div class="px-7 sm:px-8 pb-7 pt-4 border-t border-[var(--border-hairline)]/70">
               <a href="kontak.html?layanan=Litigasi%20dan%20Penyelesaian%20Sengketa" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--surface-authority)] hover:underline underline-offset-4 min-h-[44px]">
                 <span>Konsultasikan Kebutuhan Anda</span><span aria-hidden="true">→</span>
               </a>
@@ -123,15 +136,20 @@
           </article>
 
           <!-- C -->
-          <article class="rounded-[24px] bg-white p-7 sm:p-9 border border-black/[0.04] shadow-[var(--shadow-subtle)] flex flex-col justify-between">
+          <article class="group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-5">C</span>
-              <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Hukum Perdata</h2>
-              <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
-                Pendampingan terkait persoalan hubungan hukum keperdataan, perjanjian, wanprestasi, dan sengketa perdata.
-              </p>
+              <div class="aspect-[16/9] overflow-hidden bg-[var(--bg-soft)]">
+                <img src="assets/images/article-perdata-contract.jpg" alt="Hukum Perdata" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+              </div>
+              <div class="p-7 sm:p-8">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-4">C</span>
+                <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Hukum Perdata</h2>
+                <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
+                  Pendampingan terkait persoalan hubungan hukum keperdataan, perjanjian, wanprestasi, dan sengketa perdata.
+                </p>
+              </div>
             </div>
-            <div class="mt-8 pt-5 border-t border-[var(--border-hairline)]/70">
+            <div class="px-7 sm:px-8 pb-7 pt-4 border-t border-[var(--border-hairline)]/70">
               <a href="kontak.html?layanan=Hukum%20Perdata" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--surface-authority)] hover:underline underline-offset-4 min-h-[44px]">
                 <span>Konsultasikan Kebutuhan Anda</span><span aria-hidden="true">→</span>
               </a>
@@ -139,15 +157,20 @@
           </article>
 
           <!-- D -->
-          <article class="rounded-[24px] bg-white p-7 sm:p-9 border border-black/[0.04] shadow-[var(--shadow-subtle)] flex flex-col justify-between">
+          <article class="group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-5">D</span>
-              <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Hukum Pidana</h2>
-              <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
-                Konsultasi dan pendampingan dalam menghadapi permasalahan hukum pidana sesuai ketentuan peraturan perundang-undangan.
-              </p>
+              <div class="aspect-[16/9] overflow-hidden bg-[var(--bg-soft)]">
+                <img src="assets/images/article-somasi-documents.jpg" alt="Hukum Pidana" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+              </div>
+              <div class="p-7 sm:p-8">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-4">D</span>
+                <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Hukum Pidana</h2>
+                <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
+                  Konsultasi dan pendampingan dalam menghadapi permasalahan hukum pidana sesuai ketentuan peraturan perundang-undangan.
+                </p>
+              </div>
             </div>
-            <div class="mt-8 pt-5 border-t border-[var(--border-hairline)]/70">
+            <div class="px-7 sm:px-8 pb-7 pt-4 border-t border-[var(--border-hairline)]/70">
               <a href="kontak.html?layanan=Hukum%20Pidana" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--surface-authority)] hover:underline underline-offset-4 min-h-[44px]">
                 <span>Konsultasikan Kebutuhan Anda</span><span aria-hidden="true">→</span>
               </a>
@@ -155,15 +178,20 @@
           </article>
 
           <!-- E -->
-          <article class="rounded-[24px] bg-white p-7 sm:p-9 border border-black/[0.04] shadow-[var(--shadow-subtle)] flex flex-col justify-between">
+          <article class="group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-5">E</span>
-              <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Hukum Bisnis dan Korporasi</h2>
-              <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
-                Pendampingan hukum bagi pelaku usaha dan badan usaha dalam memahami aspek legal kegiatan bisnis.
-              </p>
+              <div class="aspect-[16/9] overflow-hidden bg-[var(--bg-soft)]">
+                <img src="assets/images/article-bisnis-meeting.jpg" alt="Hukum Bisnis dan Korporasi" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+              </div>
+              <div class="p-7 sm:p-8">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-4">E</span>
+                <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Hukum Bisnis dan Korporasi</h2>
+                <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
+                  Pendampingan hukum bagi pelaku usaha dan badan usaha dalam memahami aspek legal kegiatan bisnis.
+                </p>
+              </div>
             </div>
-            <div class="mt-8 pt-5 border-t border-[var(--border-hairline)]/70">
+            <div class="px-7 sm:px-8 pb-7 pt-4 border-t border-[var(--border-hairline)]/70">
               <a href="kontak.html?layanan=Hukum%20Bisnis%20dan%20Korporasi" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--surface-authority)] hover:underline underline-offset-4 min-h-[44px]">
                 <span>Konsultasikan Kebutuhan Anda</span><span aria-hidden="true">→</span>
               </a>
@@ -171,15 +199,20 @@
           </article>
 
           <!-- F -->
-          <article class="rounded-[24px] bg-white p-7 sm:p-9 border border-black/[0.04] shadow-[var(--shadow-subtle)] flex flex-col justify-between">
+          <article class="group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] flex flex-col justify-between">
             <div>
-              <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-5">F</span>
-              <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Dokumen dan Legalitas</h2>
-              <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
-                Bantuan dalam penelaahan, penyusunan, dan konsultasi dokumen hukum sesuai kebutuhan klien.
-              </p>
+              <div class="aspect-[16/9] overflow-hidden bg-[var(--bg-soft)]">
+                <img src="assets/images/article-regulasi-books.jpg" alt="Dokumen dan Legalitas" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+              </div>
+              <div class="p-7 sm:p-8">
+                <span class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[var(--bg-soft)] border border-[var(--border-hairline)] text-xs font-bold text-[var(--surface-authority)] mb-4">F</span>
+                <h2 class="font-serif-editorial text-2xl text-[var(--ink-primary)] mb-3">Dokumen dan Legalitas</h2>
+                <p class="text-sm sm:text-[15px] leading-[1.7] text-[var(--ink-secondary)]">
+                  Bantuan dalam penelaahan, penyusunan, dan konsultasi dokumen hukum sesuai kebutuhan klien.
+                </p>
+              </div>
             </div>
-            <div class="mt-8 pt-5 border-t border-[var(--border-hairline)]/70">
+            <div class="px-7 sm:px-8 pb-7 pt-4 border-t border-[var(--border-hairline)]/70">
               <a href="kontak.html?layanan=Dokumen%20dan%20Legalitas" class="inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[var(--surface-authority)] hover:underline underline-offset-4 min-h-[44px]">
                 <span>Konsultasikan Kebutuhan Anda</span><span aria-hidden="true">→</span>
               </a>
@@ -194,7 +227,7 @@
     <section class="bg-[var(--bg-canvas)] py-16 sm:py-24" data-reveal>
       <div class="max-w-4xl mx-auto px-5 sm:px-8">
         <div class="mb-10">
-          <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--ink-muted)] mb-2">Informasi Konsultasi</p>
+          <p class="text-[11px] font-semibold uppercase tracking-[0.14em] text-[var(--surface-authority)] mb-2">Informasi Konsultasi</p>
           <h2 class="font-serif-editorial text-[clamp(1.625rem,3vw,2.375rem)] leading-[1.15] text-[var(--ink-primary)]">
             Pertanyaan yang Sering Diajukan
           </h2>
@@ -240,31 +273,27 @@
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
       <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-[var(--border-hairline)]">
         <div class="md:col-span-5">
-          <div class="flex items-center gap-3 mb-3">
-            <img src="assets/images/logo-rbi.jpg" alt="Logo RBI LAW FIRM" class="w-10 h-10 rounded-full object-cover border border-[var(--border-hairline)]" />
-            <div>
-              <p class="text-sm font-bold text-[var(--ink-primary)]">RBI LAW FIRM</p>
-              <p class="text-xs text-[var(--ink-muted)]">Advocates · Legal Consultants · Trusted Legal Solutions</p>
-            </div>
-          </div>
-          <p class="text-sm leading-[1.7] text-[var(--ink-secondary)] max-w-sm mt-4">Pendampingan hukum profesional dengan mengedepankan integritas, komitmen, dan kepercayaan.</p>
+          <a href="index.html" class="inline-block mb-4" aria-label="RBI LAW FIRM">
+            <img src="assets/images/logo-rbi.jpg" alt="RBI LAW FIRM" class="h-16 w-16 sm:h-20 sm:w-20 rounded-full object-contain bg-white border border-[var(--border-hairline)]" />
+          </a>
+          <p class="text-sm leading-[1.7] text-[var(--ink-secondary)] max-w-sm">Pendampingan hukum profesional dengan mengedepankan integritas, komitmen, dan kepercayaan.</p>
         </div>
         <div class="md:col-span-4">
-          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--ink-muted)] mb-4">Menu</p>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--surface-authority)] mb-4">Menu</p>
           <ul class="grid grid-cols-2 gap-y-2.5 gap-x-4 text-sm text-[var(--ink-secondary)]">
-            <li><a href="index.html" class="hover:text-[var(--ink-primary)]">Beranda</a></li>
-            <li><a href="tentang-kami.html" class="hover:text-[var(--ink-primary)]">Tentang Kami</a></li>
-            <li><a href="layanan-hukum.html" class="hover:text-[var(--ink-primary)]">Layanan Hukum</a></li>
-            <li><a href="tim-kami.html" class="hover:text-[var(--ink-primary)]">Tim Kami</a></li>
-            <li><a href="artikel.html" class="hover:text-[var(--ink-primary)]">Artikel</a></li>
-            <li><a href="kontak.html" class="hover:text-[var(--ink-primary)]">Kontak</a></li>
+            <li><a href="index.html" class="hover:text-[var(--surface-authority)]">Beranda</a></li>
+            <li><a href="tentang-kami.html" class="hover:text-[var(--surface-authority)]">Tentang Kami</a></li>
+            <li><a href="layanan-hukum.html" class="hover:text-[var(--surface-authority)]">Layanan Hukum</a></li>
+            <li><a href="tim-kami.html" class="hover:text-[var(--surface-authority)]">Tim Kami</a></li>
+            <li><a href="artikel.html" class="hover:text-[var(--surface-authority)]">Artikel</a></li>
+            <li><a href="kontak.html" class="hover:text-[var(--surface-authority)]">Kontak</a></li>
           </ul>
         </div>
         <div class="md:col-span-3">
-          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--ink-muted)] mb-4">Kontak</p>
+          <p class="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--surface-authority)] mb-4">Kontak</p>
           <div class="space-y-2.5 text-sm text-[var(--ink-secondary)]">
-            <p><a href="https://wa.me/628115449000" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--ink-primary)] underline underline-offset-4">08115449000</a></p>
-            <p><a href="mailto:lawfirmrbi@gmail.com" class="hover:text-[var(--ink-primary)] underline underline-offset-4 break-all">lawfirmrbi@gmail.com</a></p>
+            <p><a href="https://wa.me/628115449000" target="_blank" rel="noopener noreferrer" class="hover:text-[var(--surface-authority)] underline underline-offset-4">08115449000</a></p>
+            <p><a href="mailto:lawfirmrbi@gmail.com" class="hover:text-[var(--surface-authority)] underline underline-offset-4 break-all">lawfirmrbi@gmail.com</a></p>
           </div>
         </div>
       </div>

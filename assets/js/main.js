@@ -244,17 +244,24 @@ document.addEventListener('DOMContentLoaded', () => {
       relatedGrid.innerHTML = related
         .map(
           (item) => `
-          <article class="group rounded-[22px] bg-white border border-[var(--border-hairline)] overflow-hidden p-5 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+          <article class="group rounded-[22px] bg-white border border-[var(--border-hairline)] overflow-hidden hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
             <div>
-              <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--surface-authority)] mb-2">${item.category}</span>
-              <h3 class="font-serif-editorial text-lg leading-[1.3] text-[var(--ink-primary)] mb-2">
-                <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="hover:text-[var(--surface-authority)] transition-colors">${item.title}</a>
-              </h3>
-              <p class="text-xs text-[var(--ink-muted)]">${item.date}</p>
+              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[var(--bg-soft)]">
+                <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+              </a>
+              <div class="p-5">
+                <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.1em] text-[var(--surface-authority)] mb-2">${item.category}</span>
+                <h3 class="font-serif-editorial text-lg leading-[1.3] text-[var(--ink-primary)] mb-2">
+                  <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="hover:text-[var(--surface-authority)] transition-colors">${item.title}</a>
+                </h3>
+                <p class="text-xs text-[var(--ink-muted)]">${item.date}</p>
+              </div>
             </div>
-            <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--ink-primary)] mt-4 group-hover:text-[var(--surface-authority)]">
-              <span>Baca Artikel</span><span>→</span>
-            </a>
+            <div class="px-5 pb-5">
+              <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--surface-authority)] hover:underline underline-offset-4">
+                <span>Baca Artikel</span><span>→</span>
+              </a>
+            </div>
           </article>`
         )
         .join('');
