@@ -43,7 +43,7 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* Whisper-subtle architectural geometric grid behind hero (Homely-inspired depth on white canvas) */
+/* Whisper-subtle architectural geometric grid behind hero */
 .bg-grid-legal {
   background-image:
     linear-gradient(to right, rgba(15, 71, 153, 0.045) 1px, transparent 1px),
@@ -51,7 +51,44 @@ body {
   background-size: 56px 56px;
 }
 
-/* Continuous editorial marquee strip (BASIC®-inspired dynamic movement) */
+/* Guaranteed High-Contrast Deep Royal Blue Architectural Surface (zero Tailwind opacity compilation risk) */
+.bg-royal-authority {
+  background:
+    radial-gradient(circle at 90% 10%, rgba(56, 138, 245, 0.28) 0%, transparent 48%),
+    radial-gradient(circle at 8% 92%, rgba(255, 255, 255, 0.08) 0%, transparent 45%),
+    linear-gradient(135deg, #08204A 0%, #0F4799 54%, #1559BE 100%);
+}
+
+/* Gentle floating up-and-down motion for Hero orbit badges */
+@keyframes float-updown {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes float-updown-alt {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+.animate-float-updown {
+  animation: float-updown 4.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-float-updown-alt {
+  animation: float-updown-alt 4.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Continuous editorial marquee strip */
 @keyframes rbi-marquee {
   0% {
     transform: translateX(0);
@@ -100,6 +137,10 @@ body {
     flex-wrap: wrap;
     justify-content: center;
     width: 100%;
+  }
+  .animate-float-updown,
+  .animate-float-updown-alt {
+    animation: none;
   }
   [data-reveal] {
     opacity: 1;

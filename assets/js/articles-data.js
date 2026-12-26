@@ -5,7 +5,7 @@ window.RBI_ARTICLES = [
     category: 'Edukasi Hukum',
     date: '18 Desember 2026',
     readTime: '4 menit baca',
-    image: 'assets/images/article-somasi-documents.jpg',
+    image: 'assets/images/unique-executive-suit.jpg',
     excerpt: 'Menerima surat somasi sering kali memicu kepanikan. Padahal, respons yang tenang, berbasis dokumen, dan tepat waktu menentukan posisi hukum Anda.',
     content: `
       <p>Somasi atau teguran resmi merupakan instrumen hukum yang lazim digunakan dalam hubungan keperdataan maupun bisnis sebelum suatu sengketa berlanjut ke ranah pengadilan. Surat ini pada hakikatnya adalah pemberitahuan formal agar suatu pihak memenuhi prestasi atau menghentikan tindakan tertentu dalam tenggang waktu yang ditentukan.</p>
@@ -24,7 +24,7 @@ window.RBI_ARTICLES = [
     category: 'Hukum Perdata',
     date: '11 Desember 2026',
     readTime: '5 menit baca',
-    image: 'assets/images/article-perdata-contract.jpg',
+    image: 'assets/images/unique-courthouse-pillars.jpg',
     excerpt: 'Mengenali unsur wanprestasi menurut KUHPerdata serta pentingnya klausul penyelesaian sengketa yang jelas sejak tahap penyusunan kontrak.',
     content: `
       <p>Dalam praktik komersial sehari-hari, kerja sama usaha bertumpu pada perjanjian yang mengikat para pihak sebagai undang-undang. Namun, dinamika arus kas, perubahan kondisi pasar, atau kelalaian operasional kerap memicu terjadinya wanprestasi (ingkar janji).</p>
@@ -45,7 +45,7 @@ window.RBI_ARTICLES = [
     category: 'Hukum Pidana',
     date: '04 Desember 2026',
     readTime: '5 menit baca',
-    image: 'assets/images/article-pidana-courtroom.jpg',
+    image: 'assets/images/article-regulasi-books.jpg',
     excerpt: 'Pemahaman atas asas praduga tak bersalah serta hak pendampingan penasihat hukum sejak pemeriksaan awal sesuai KUHAP.',
     content: `
       <p>Dipanggil untuk memberikan klarifikasi atau keterangan dalam suatu proses penyelidikan maupun penyidikan pidana kerap menimbulkan tekanan psikologis yang besar. Oleh karena itu, pemahaman mengenai hak-hak hukum yang dilindungi undang-undang menjadi hal yang sangat mendasar.</p>
@@ -76,7 +76,7 @@ window.RBI_ARTICLES = [
     category: 'Regulasi dan Perundang-undangan',
     date: '19 November 2026',
     readTime: '4 menit baca',
-    image: 'assets/images/article-regulasi-books.jpg',
+    image: 'assets/images/legal-tax-analysis.jpg',
     excerpt: 'Pembaruan peraturan perizinan, ketenagakerjaan, dan tata kelola menuntut perusahaan memiliki mekanisme pemantauan kepatuhan yang berkala.',
     content: `
       <p>Perubahan regulasi di tingkat undang-undang maupun peraturan pelaksana sektoral menuntut pelaku usaha untuk terus menyesuaikan struktur operasional dan dokumen internal perusahaan. Ketidakpatuhan administratif tidak jarang berdampak langsung pada sanksi denda hingga pembekuan izin operasional.</p>
@@ -90,7 +90,7 @@ window.RBI_ARTICLES = [
     category: 'Opini dan Analisis Hukum',
     date: '10 November 2026',
     readTime: '5 menit baca',
-    image: 'assets/images/legal-scales-minimal.jpg',
+    image: 'assets/images/unique-lady-justice.jpg',
     excerpt: 'Kontrak yang baik bukan sekadar dokumen formalitas, melainkan peta mitigasi risiko yang jelas ketika kondisi bisnis berubah.',
     content: `
       <p>Banyak pelaku usaha masih memandang kontrak kerja sama sebagai formalitas administratif semata, sehingga kerap menggunakan templat umum tanpa menyesuaikan karakter transaksi yang sebenarnya. Akibatnya, ketika terjadi perbedaan penafsiran di kemudian hari, klausul yang kabur justru memperpanjang konflik.</p>
