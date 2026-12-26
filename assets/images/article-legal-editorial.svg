@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="stone" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F5F3EE"/>
+      <stop offset="100%" stop-color="#E8E3D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#stone)"/>
+  <!-- Soft Window Shadow -->
+  <polygon points="0,0 520,0 240,675 0,675" fill="#13161C" opacity="0.04"/>
+  <!-- Cream Legal Stationery -->
+  <rect x="330" y="120" width="480" height="440" rx="10" fill="#FFFFFF" stroke="#E0DBD0" stroke-width="2"/>
+  <rect x="385" y="185" width="140" height="8" rx="4" fill="#13386E" opacity="0.85"/>
+  <rect x="385" y="225" width="360" height="6" rx="3" fill="#D8D4CB"/>
+  <rect x="385" y="248" width="340" height="6" rx="3" fill="#D8D4CB"/>
+  <rect x="385" y="271" width="350" height="6" rx="3" fill="#D8D4CB"/>
+  <rect x="385" y="294" width="280" height="6" rx="3" fill="#D8D4CB"/>
+  <rect x="385" y="340" width="360" height="6" rx="3" fill="#E3DFD7"/>
+  <rect x="385" y="363" width="320" height="6" rx="3" fill="#E3DFD7"/>
+  <rect x="385" y="386" width="240" height="6" rx="3" fill="#E3DFD7"/>
+  <!-- Minimalist Fountain Pen -->
+  <g transform="translate(650 390) rotate(-32)">
+    <rect x="0" y="0" width="260" height="18" rx="9" fill="#13161C"/>
+    <rect x="175" y="0" width="12" height="18" fill="#C2A368"/>
+    <polygon points="260,3 292,9 260,15" fill="#C2A368"/>
+  </g>
+</svg>

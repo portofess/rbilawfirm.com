@@ -1,0 +1,114 @@
+:root {
+  /* RBI LAW FIRM — Quiet Authority Minimalism (Harmonized with Official Logo) */
+  --bg-canvas: #FFFFFF;
+  --bg-warm: #F4F2ED;
+  --bg-soft: #F6F8FB;
+  --surface-authority: #13386E;
+  --surface-authority-hover: #0D2850;
+  --surface-dock: #141821;
+
+  --ink-primary: #13161C;
+  --ink-secondary: #4A5160;
+  --ink-muted: #858D9D;
+  --accent-soft: #A6BEE0;
+  --accent-gold: #C2A368;
+  --accent-status: #10B981;
+
+  --border-hairline: #E5E8EE;
+  --radius-card: 24px;
+  --radius-inner: 16px;
+  --radius-pill: 9999px;
+
+  --shadow-subtle: 0 2px 12px -2px rgba(19, 22, 28, 0.04);
+  --shadow-float: 0 18px 42px -14px rgba(19, 22, 28, 0.10);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html,
+body {
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.font-serif-editorial {
+  font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly for horizontal pill filters on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle scroll-reveal animation */
+[data-reveal] {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.65s var(--ease-out-expo), transform 0.65s var(--ease-out-expo);
+}
+[data-reveal].is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  [data-reveal] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Editorial article prose styling */
+.article-prose h2 {
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: clamp(1.375rem, 2.2vw, 1.75rem);
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--ink-primary);
+  margin-top: 2.25rem;
+  margin-bottom: 0.875rem;
+}
+
+.article-prose p {
+  font-size: 1rem;
+  line-height: 1.78;
+  color: var(--ink-secondary);
+  margin-bottom: 1.25rem;
+}
+
+.article-prose ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 1.5rem;
+  color: var(--ink-secondary);
+}
+
+.article-prose li {
+  line-height: 1.72;
+  margin-bottom: 0.5rem;
+}
+
+.article-prose blockquote {
+  border-left: 2px solid var(--surface-authority);
+  padding-left: 1.25rem;
+  margin: 1.75rem 0;
+  font-family: 'Newsreader', Georgia, serif;
+  font-size: 1.2rem;
+  line-height: 1.55;
+  color: var(--ink-primary);
+}
