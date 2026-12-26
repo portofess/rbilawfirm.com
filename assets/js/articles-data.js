@@ -61,7 +61,7 @@ window.RBI_ARTICLES = [
     category: 'Hukum Bisnis',
     date: '26 November 2026',
     readTime: '4 menit baca',
-    image: 'assets/images/article-bisnis-meeting.jpg',
+    image: 'assets/images/new-art-bisnis-audit.jpg',
     excerpt: 'Uji tuntas hukum membantu pemilik usaha dan direksi memetakan liabilitas tersembunyi sebelum menandatangani kerja sama strategis atau akuisisi.',
     content: `
       <p>Keputusan ekspansi usaha, penyertaan modal, atau penggabungan bisnis menuntut lebih dari sekadar proyeksi finansial yang menjanjikan. Di balik laporan keuangan yang sehat, sering terdapat risiko hukum tersembunyi seperti sengketa aset, perizinan yang belum mutakhir, atau kewajiban kontraktual yang memberatkan.</p>
@@ -90,7 +90,7 @@ window.RBI_ARTICLES = [
     category: 'Opini dan Analisis Hukum',
     date: '10 November 2026',
     readTime: '5 menit baca',
-    image: 'assets/images/unique-lady-justice.jpg',
+    image: 'assets/images/new-art-opini.jpg',
     excerpt: 'Kontrak yang baik bukan sekadar dokumen formalitas, melainkan peta mitigasi risiko yang jelas ketika kondisi bisnis berubah.',
     content: `
       <p>Banyak pelaku usaha masih memandang kontrak kerja sama sebagai formalitas administratif semata, sehingga kerap menggunakan templat umum tanpa menyesuaikan karakter transaksi yang sebenarnya. Akibatnya, ketika terjadi perbedaan penafsiran di kemudian hari, klausul yang kabur justru memperpanjang konflik.</p>
