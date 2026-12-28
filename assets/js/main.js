@@ -40,8 +40,25 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Escape') closeDrawer();
   });
 
-  // 3. Screenshot-ready Reveal (all sections stay immediately visible on full-page capture)
-  document.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-visible'));
+  // 3. Subtle Scroll Reveal with Blur
+  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const revealNodes = document.querySelectorAll('[data-reveal]');
+  if (!prefersReducedMotion && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+    );
+    revealNodes.forEach((el) => observer.observe(el));
+  } else {
+    revealNodes.forEach((el) => el.classList.add('is-visible'));
+  }
 
   // 4. Hairline Accordion Controller (FAQ)
   document.querySelectorAll('[data-accordion-trigger]').forEach((btn) => {

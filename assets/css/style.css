@@ -437,20 +437,24 @@ html[data-theme="blue"] .service-acc-card.is-open {
   scrollbar-width: none;
 }
 
-/* Full-page & screenshot-ready sections: always visible without blocking opacity:0 */
+/* Subtle scroll-reveal animation with gentle blur */
 [data-reveal] {
-  opacity: 1;
-  transform: none;
-  transition: opacity 0.45s var(--ease-out-expo), transform 0.45s var(--ease-out-expo);
+  opacity: 0;
+  filter: blur(6px);
+  transform: translateY(18px);
+  transition: opacity 0.65s var(--ease-out-expo), filter 0.65s var(--ease-out-expo), transform 0.65s var(--ease-out-expo);
+  will-change: opacity, filter, transform;
 }
 [data-reveal].is-visible {
   opacity: 1;
-  transform: none;
+  filter: blur(0);
+  transform: translateY(0);
 }
 
 @media print {
   [data-reveal] {
     opacity: 1 !important;
+    filter: none !important;
     transform: none !important;
   }
 }
