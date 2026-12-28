@@ -82,6 +82,28 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // 4b. Expandable Numbered Service Accordion (Center-Arch Beranda)
+  document.querySelectorAll('[data-service-card-trigger]').forEach((trigger) => {
+    trigger.addEventListener('click', () => {
+      const card = trigger.closest('[data-service-card]');
+      const group = trigger.closest('[data-service-accordion]');
+      if (!card || !group) return;
+
+      const isOpen = card.classList.contains('is-open');
+      group.querySelectorAll('[data-service-card]').forEach((item) => {
+        item.classList.remove('is-open');
+        item.querySelector('[data-service-card-trigger]')?.setAttribute('aria-expanded', 'false');
+        item.querySelector('[data-service-panel]')?.classList.add('hidden');
+      });
+
+      if (!isOpen) {
+        card.classList.add('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+        card.querySelector('[data-service-panel]')?.classList.remove('hidden');
+      }
+    });
+  });
+
   // 5. Render Home Latest Articles Preview (index.html)
   const homeArticlesGrid = document.getElementById('home-articles-grid');
   if (homeArticlesGrid && Array.isArray(window.RBI_ARTICLES)) {
