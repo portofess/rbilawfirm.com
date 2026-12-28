@@ -99,14 +99,7 @@ html[data-theme="blue"] #mobile-drawer-panel {
   color: #FFFFFF !important;
 }
 
-html[data-theme="blue"] .bg-royal-authority {
-  background:
-    radial-gradient(circle at 90% 10%, rgba(147, 197, 253, 0.18) 0%, transparent 50%),
-    linear-gradient(135deg, #071D44 0%, #0D3678 56%, #13489D 100%);
-  border: 1px solid rgba(191, 219, 254, 0.22);
-}
-
-/* Protect crisp white cards inside Blue Theme so text on white cards NEVER turns white */
+/* Protect standalone crisp white cards inside Blue Theme */
 html[data-theme="blue"] .surface-white-card {
   background-color: #FFFFFF !important;
   color: #0E172A !important;
@@ -142,6 +135,128 @@ html[data-theme="blue"] .surface-white-card textarea {
   background-color: #F5F9FF !important;
   color: #0E172A !important;
   border-color: #DCE7F7 !important;
+}
+
+/* ==========================================================================
+   BLUE THEME LAYERED CONTRAST RULE (Gelap -> Lapis 1 Putih -> Lapis 2 Biru Teks Putih)
+   Never stack dark blue directly on dark blue!
+   ========================================================================== */
+html[data-theme="blue"] .bg-royal-authority {
+  background: linear-gradient(180deg, #FFFFFF 0%, #F7FAFF 100%) !important;
+  color: #0E172A !important;
+  border: 1px solid rgba(255, 255, 255, 0.92) !important;
+  box-shadow: 0 28px 60px -14px rgba(3, 14, 38, 0.55) !important;
+}
+
+/* Lapis 1 (White container) typography & controls */
+html[data-theme="blue"] .bg-royal-authority h1,
+html[data-theme="blue"] .bg-royal-authority h2,
+html[data-theme="blue"] .bg-royal-authority h3 {
+  color: #0E172A !important;
+}
+html[data-theme="blue"] .bg-royal-authority p {
+  color: #475569 !important;
+}
+html[data-theme="blue"] .bg-royal-authority .authority-eyebrow {
+  background-color: #EEF4FD !important;
+  border-color: #C5D9F8 !important;
+  color: #0F4799 !important;
+}
+html[data-theme="blue"] .bg-royal-authority .authority-subaccent {
+  color: #0F4799 !important;
+}
+html[data-theme="blue"] .bg-royal-authority .authority-btn-outline {
+  background-color: #EEF4FD !important;
+  border-color: #BDD3F6 !important;
+  color: #0F4799 !important;
+}
+html[data-theme="blue"] .bg-royal-authority .authority-btn-outline:hover {
+  background-color: #DCEAFB !important;
+}
+html[data-theme="blue"] .bg-royal-authority .authority-btn-solid {
+  background-color: #0F4799 !important;
+  color: #FFFFFF !important;
+  border-color: transparent !important;
+}
+html[data-theme="blue"] .bg-royal-authority .authority-btn-solid:hover {
+  background-color: #0B3575 !important;
+}
+html[data-theme="blue"] .bg-royal-authority .authority-role-pill {
+  background-color: #0F4799 !important;
+  border-color: #0F4799 !important;
+  color: #FFFFFF !important;
+}
+
+/* Lapis 2 (Inner Cards inside White Lapis 1) -> Royal Blue Surface with Crisp White Text */
+html[data-theme="blue"] .bg-royal-authority .surface-white-card {
+  background-color: #0F4799 !important;
+  background-image: linear-gradient(145deg, #092658 0%, #0F4799 56%, #185EC9 100%) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(147, 197, 253, 0.3) !important;
+  box-shadow: 0 20px 42px -12px rgba(8, 32, 74, 0.35) !important;
+}
+html[data-theme="blue"] .bg-royal-authority .surface-white-card h1,
+html[data-theme="blue"] .bg-royal-authority .surface-white-card h2,
+html[data-theme="blue"] .bg-royal-authority .surface-white-card h3,
+html[data-theme="blue"] .bg-royal-authority .surface-white-card strong,
+html[data-theme="blue"] .bg-royal-authority .surface-white-card .card-ink-primary {
+  color: #FFFFFF !important;
+}
+html[data-theme="blue"] .bg-royal-authority .surface-white-card p,
+html[data-theme="blue"] .bg-royal-authority .surface-white-card li,
+html[data-theme="blue"] .bg-royal-authority .surface-white-card .card-ink-secondary {
+  color: #DBEAFE !important;
+}
+html[data-theme="blue"] .bg-royal-authority .surface-white-card .card-ink-accent {
+  color: #93C5FD !important;
+}
+html[data-theme="blue"] .bg-royal-authority .surface-white-card .card-badge-soft {
+  background-color: rgba(255, 255, 255, 0.16) !important;
+  color: #FFFFFF !important;
+  border: 1px solid rgba(255, 255, 255, 0.25) !important;
+}
+html[data-theme="blue"] .bg-royal-authority .surface-white-card .card-divider {
+  border-color: rgba(255, 255, 255, 0.2) !important;
+}
+html[data-theme="blue"] .bg-royal-authority .surface-white-card li svg {
+  color: #93C5FD !important;
+}
+html[data-theme="blue"] .bg-royal-authority .surface-white-card a {
+  background-color: #FFFFFF !important;
+  color: #0F4799 !important;
+}
+html[data-theme="blue"] .bg-royal-authority .surface-white-card a:hover {
+  background-color: #E8F1FE !important;
+}
+
+/* Hero dark pills & icons flip to crisp white on dark blue hero canvas */
+html[data-theme="blue"] .hero-pill-contrast {
+  background-color: #FFFFFF !important;
+  color: #08204A !important;
+  border-color: rgba(255, 255, 255, 0.9) !important;
+}
+html[data-theme="blue"] .hero-pill-contrast:hover {
+  background-color: #E8F1FE !important;
+}
+
+/* Alternating blue cards on dark blue canvas lift into bright royal blue */
+html[data-theme="blue"] .surface-blue-pop {
+  background: linear-gradient(145deg, #1659C2 0%, #1F6FE5 100%) !important;
+  border-color: rgba(191, 219, 254, 0.5) !important;
+  box-shadow: 0 20px 44px -14px rgba(3, 14, 38, 0.55) !important;
+}
+
+/* Standalone blue info box flips to white Lapis 1 on dark blue canvas */
+html[data-theme="blue"] .surface-flip-white {
+  background-color: #FFFFFF !important;
+  color: #0E172A !important;
+  border-color: rgba(255, 255, 255, 0.9) !important;
+}
+html[data-theme="blue"] .surface-flip-white p:first-child {
+  color: #0F4799 !important;
+}
+html[data-theme="blue"] .surface-flip-white p:not(:first-child) {
+  color: #475569 !important;
 }
 
 /* Secondary white outline buttons in Blue Theme */
@@ -274,6 +389,11 @@ html[data-theme="blue"] .service-acc-card {
   border-color: rgba(147, 197, 253, 0.35) !important;
   color: #FFFFFF !important;
   box-shadow: 0 24px 50px -14px rgba(8, 32, 74, 0.35);
+}
+html[data-theme="blue"] .service-acc-card.is-open {
+  background: linear-gradient(135deg, #1454B8 0%, #1C69DD 62%, #2579F2 100%) !important;
+  border-color: rgba(191, 219, 254, 0.55) !important;
+  box-shadow: 0 26px 56px -12px rgba(3, 14, 38, 0.55);
 }
 .service-acc-card.is-open .acc-num {
   color: #93C5FD !important;
