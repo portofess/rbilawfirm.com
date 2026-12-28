@@ -40,25 +40,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (e.key === 'Escape') closeDrawer();
   });
 
-  // 3. Subtle Scroll Reveal
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revealNodes = document.querySelectorAll('[data-reveal]');
-  if (!prefersReducedMotion && 'IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
-    );
-    revealNodes.forEach((el) => observer.observe(el));
-  } else {
-    revealNodes.forEach((el) => el.classList.add('is-visible'));
-  }
+  // 3. Screenshot-ready Reveal (all sections stay immediately visible on full-page capture)
+  document.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-visible'));
 
   // 4. Hairline Accordion Controller (FAQ)
   document.querySelectorAll('[data-accordion-trigger]').forEach((btn) => {
@@ -114,7 +97,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <article class="surface-white-card group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] hover:-translate-y-1 hover:shadow-[var(--shadow-float)] transition-all duration-300 flex flex-col justify-between">
           <div>
             <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[#F5F9FF]">
-              <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+              <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
             </a>
             <div class="p-6 sm:p-7">
               <div class="flex items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] card-ink-accent text-[#0F4799] mb-3">
@@ -162,7 +145,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <article class="surface-white-card group rounded-[24px] bg-white border border-[var(--border-hairline)] overflow-hidden shadow-[var(--shadow-subtle)] hover:-translate-y-1 hover:shadow-[var(--shadow-float)] transition-all duration-300 flex flex-col justify-between">
             <div>
               <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[#F5F9FF]">
-                <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
               </a>
               <div class="p-6 sm:p-7">
                 <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-semibold uppercase tracking-[0.1em] card-ink-accent text-[#0F4799] mb-3">
@@ -271,7 +254,7 @@ document.addEventListener('DOMContentLoaded', () => {
           <article class="surface-white-card group rounded-[22px] bg-white border border-[var(--border-hairline)] overflow-hidden hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
             <div>
               <a href="artikel-detail.html?slug=${encodeURIComponent(item.slug)}" class="block aspect-[16/10] overflow-hidden bg-[#F5F9FF]">
-                <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" loading="lazy" />
+                <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
               </a>
               <div class="p-5">
                 <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.1em] card-ink-accent text-[#0F4799] mb-2">${item.category}</span>
