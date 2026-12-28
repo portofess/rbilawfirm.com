@@ -24,7 +24,7 @@ window.RBI_ARTICLES = [
     category: 'Hukum Perdata',
     date: '11 Desember 2026',
     readTime: '5 menit baca',
-    image: 'assets/images/unique-courthouse-pillars.jpg',
+    image: 'assets/images/gedung-kementerian-hukum-ri.jpg',
     excerpt: 'Mengenali unsur wanprestasi menurut KUHPerdata serta pentingnya klausul penyelesaian sengketa yang jelas sejak tahap penyusunan kontrak.',
     content: `
       <p>Dalam praktik komersial sehari-hari, kerja sama usaha bertumpu pada perjanjian yang mengikat para pihak sebagai undang-undang. Namun, dinamika arus kas, perubahan kondisi pasar, atau kelalaian operasional kerap memicu terjadinya wanprestasi (ingkar janji).</p>
@@ -61,7 +61,7 @@ window.RBI_ARTICLES = [
     category: 'Hukum Bisnis',
     date: '26 November 2026',
     readTime: '4 menit baca',
-    image: 'assets/images/new-art-bisnis-audit.jpg',
+    image: 'assets/images/persidangan-mk-ri.jpg',
     excerpt: 'Uji tuntas hukum membantu pemilik usaha dan direksi memetakan liabilitas tersembunyi sebelum menandatangani kerja sama strategis atau akuisisi.',
     content: `
       <p>Keputusan ekspansi usaha, penyertaan modal, atau penggabungan bisnis menuntut lebih dari sekadar proyeksi finansial yang menjanjikan. Di balik laporan keuangan yang sehat, sering terdapat risiko hukum tersembunyi seperti sengketa aset, perizinan yang belum mutakhir, atau kewajiban kontraktual yang memberatkan.</p>
@@ -76,7 +76,7 @@ window.RBI_ARTICLES = [
     category: 'Regulasi dan Perundang-undangan',
     date: '19 November 2026',
     readTime: '4 menit baca',
-    image: 'assets/images/legal-tax-analysis.jpg',
+    image: 'assets/images/gedung-kemenkeu-jakarta.jpg',
     excerpt: 'Pembaruan peraturan perizinan, ketenagakerjaan, dan tata kelola menuntut perusahaan memiliki mekanisme pemantauan kepatuhan yang berkala.',
     content: `
       <p>Perubahan regulasi di tingkat undang-undang maupun peraturan pelaksana sektoral menuntut pelaku usaha untuk terus menyesuaikan struktur operasional dan dokumen internal perusahaan. Ketidakpatuhan administratif tidak jarang berdampak langsung pada sanksi denda hingga pembekuan izin operasional.</p>
